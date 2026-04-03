@@ -1,0 +1,34 @@
+clone 
+add
+commit
+log
+push
+pull
+diff
+branch
+merge
+chechout
+
+git -version control software
+GitHub
+
+code synchronization
+backend developer
+frontend developer
+this both stored common space 
+
+Repository?
+data stored --data base
+file stored --folder
+code stored -- repository
+they two repo
+1)local repo and
+2)cloud repo
+
+how to create repo in GitHub?
+sign in GitHub
+create new repo
+repo name
+
+
+
